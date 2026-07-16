@@ -1,6 +1,6 @@
 # AdaL Visual Style
 
-A spec for generating still assets and animations for feature releases. The core stays constant so every release still reads as AdaL. Each release gets room to vary through one accent color and its own subject.
+A spec for generating still animations for feature releases. The core stays constant so every release still reads as AdaL. Each release gets room to vary through one accent color and its own subject.
 
 ---
 
