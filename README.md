@@ -2,7 +2,9 @@
 **
 - Gemini 3.1 Pro did better than GPT-5.6 on these tasks. It handled text and 3D room space more reliably. It still changes things it was not asked to change, so it needs tight change-and-keep prompting and a locked hero asset to stay in line.
 - GPT-5.6 was better for REALISM but weaker for the style in the style guide. It tended to jump straight to generating without asking clarifying questions, and the output came out cheaper looking, with flat glow and generic sci-fi text. Usable, but needs more correction.
- So I'd use GPT if there's a very detailed change I want such as rendering a character in a glowy style -- GPT is more precise. But with the video gen, Gemini performs well with glow and dots. 
+ So I'd use GPT if there's a very detailed change I want such as rendering a character in a glowy style -- GPT is more precise. But with the video gen, Gemini performs well with glow and dots.
+Model comparison with same prompt: 
+<img width="1344" height="1342" alt="Screenshot 2026-07-15 at 6 31 44 PM" src="https://github.com/user-attachments/assets/9288ffad-3e87-4ab5-b297-5731d1619648" />
 
 Install skill https://hyperframes.heygen.com/ for video generation. 
 
